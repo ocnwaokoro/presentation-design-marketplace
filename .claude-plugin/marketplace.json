@@ -1,0 +1,14 @@
+{
+  "name": "presentation-design",
+  "owner": {
+    "name": "ocnwaokoro",
+    "email": "noreply@github.com"
+  },
+  "plugins": [
+    {
+      "name": "presentation-design",
+      "description": "18 presentation design skills covering audience analysis, storytelling, data visualization, layout, color, typography, images, animation, delivery, and more",
+      "source": "./plugins/presentation-design"
+    }
+  ]
+}
